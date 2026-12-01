@@ -14,4 +14,4 @@ Si on tire C en premier (1/3) : de même avec B, succès.
 
 P(succès) = 2/3 ≈ 0,667. Vos 900 tentatives (3 graines × 300) devraient donner environ 0,667 ± 0,016.
 
-Question 2
+Question 2 : Ecriture fonction 
